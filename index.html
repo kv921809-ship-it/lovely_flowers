@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Facts About Me with Music & Lilies</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts: Bodoni Moda -->
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;600&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      margin: 0;
+      background-color: #ffd6e8; /* pastel pink */
+      font-family: 'Bodoni Moda', serif;
+      color: #4b2e2e;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 20px;
+      position: relative;
+      overflow-x: hidden;
+      z-index: 2;
+    }
+
+    .pastel-heading {
+      background-color: #ffb6c1;
+      color: #fff;
+      font-size: 3rem;
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      margin: 30px auto 20px;
+      max-width: 700px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .content-box {
+      border: 2px solid #ffc0cb;
+      background-color: #ffe4ec;
+      padding: 20px;
+      border-radius: 12px;
+      margin-bottom: 30px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .content-box h3 {
+      color: #d94f7a;
+      margin-bottom: 15px;
+      font-size: 1.5rem;
+    }
+
+    .content-box p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    /* Music Player */
+    .music-player {
+      margin: 30px auto;
+      text-align: center;
+      background-color: #ffe4ec;
+      padding: 15px;
+      border-radius: 12px;
+      border: 2px solid #ffc0cb;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      max-width: 700px;
+    }
+
+    .music-player a {
+      color: #d94f7a;
+      text-decoration: underline;
+      font-weight: 600;
+    }
+
+    /* Falling Lily Animation */
+    .lily {
+      position: fixed;
+      top: -100px;
+      width: 50px;
+      opacity: 0.8;
+      animation: fall linear infinite;
+      pointer-events: none;
+      user-select: none;
+      z-index: 0;
+    }
+
+    @keyframes fall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+      }
+      100% {
+        transform: translateY(120vh) rotate(360deg);
+      }
+    }
+
+    /* Background Lily Pattern */
+    .extra-lilies {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.05;
+      background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/White_Lily_Flower.png/240px-White_Lily_Flower.png');
+      background-repeat: repeat;
+      background-size: 80px;
+      pointer-events: none;
+      user-select: none;
+      z-index: 0;
+    }
+
+    /* GIF container for the Laufey meme */
+    .laufey-gif-container {
+      max-width: 300px;
+      margin: 30px auto;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(255, 182, 193, 0.6);
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Responsive GIF embeds */
+    .tenor-gif-embed {
+      margin: 30px 0;
+      max-width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    /* Interactive floating petals */
+    .petal {
+      position: absolute;
+      width: 30px;
+      opacity: 0.7;
+      pointer-events: none;
+      user-select: none;
+      z-index: 0;
+    }
+
+    /* Responsive */
+    @media (max-width: 600px) {
+      .pastel-heading {
+        font-size: 2.2rem;
+        padding: 20px;
+      }
+      .content-box p {
+        font-size: 1rem;
+      }
+      .lily {
+        width: 35px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Falling Lilies -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/White_Lily_Flower.png/240px-White_Lily_Flower.png" class="lily" style="left: 5%; animation-duration: 8s" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/White_Lily_Flower.png/240px-White_Lily_Flower.png" class="lily" style="left: 20%; animation-duration: 6.5s" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/White_Lily_Flower.png/240px-White_Lily_Flower.png" class="lily" style="left: 35%; animation-duration: 4.2s" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/White_Lily_Flower.png/240px-White_Lily_Flower.png" class="lily" style="left: 50%; animation-duration: 5.8s" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/White_Lily_Flower.png/240px-White_Lily_Flower.png" class="lily" style="left: 65%; animation-duration: 4.9s" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/White_Lily_Flower.png/240px-White_Lily_Flower.png" class="lily" style="left: 80%; animation-duration: 6.1s" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/White_Lily_Flower.png/240px-White_Lily_Flower.png" class="lily" style="left: 90%; animation-duration: 5.3s" />
+
+  <!-- Background Lily Pattern -->
+  <div class="extra-lilies"></div>
+
+  <!-- Heading -->
+  <h1 class="pastel-heading">Facts About Me</h1>
+
+  <!-- Laufey GIF -->
+  <div class="laufey-gif-container">
+    <div
+      class="tenor-gif-embed"
+      data-postid="2526755154502463804"
+      data-share-method="host"
+      data-aspect-ratio="0.799197"
+      data-width="100%"
+    >
+      <a href="https://tenor.com/view/laufey-gif-2526755154502463804">Laufey Meme</a> from
+      <a href="https://tenor.com/search/laufey-memes">Laufey Memes</a>
+    </div>
+  </div>
+
+  <!-- Music Player -->
+  <div class="music-player">
+    <h3>Music</h3>
+    <p>
+      Listen to <em>“From The Start” by Laufey</em> on YouTube: <br />
+      <a
+        href="https://youtu.be/lSD_L-xic9o?list=RDlSD_L-xic9o"
+        target="_blank"
+        rel="noopener noreferrer"
+      >https://youtu.be/lSD_L-xic9o?list=RDlSD_L-xic9o</a>
+    </p>
+  </div>
+
+  <!-- Main Content -->
+  <div class="content">
+    <!-- GIF 1 -->
+    <div
+      class="tenor-gif-embed"
+      data-postid="16359667"
+      data-share-method="host"
+      data-aspect-ratio="0.746875"
+      data-width="100%"
+    >
+      <a href="https://tenor.com/view/flower-bloom-red-flower-gif-16359667">Flower Bloom GIF</a> from
+      <a href="https://tenor.com/search/flower-gifs">Flower GIFs</a>
+    </div>
+
+    <!-- Facts -->
+    <div class="content-box">
+      <h3>Three Interesting Facts About Me</h3>
+
+      <p>
+        <strong>1. I love listening to music.</strong><br />
+        My favorite artist is <em>Laufey</em>. She has wonderful, magnificent, angelic, elegant songs — it’s like you are being blessed by angels.
+      </p>
+
+      <p>
+        <strong>2. I love lilies.</strong><br />
+        I find lilies to be so beautiful and they’re just so pretty to look at.
+      </p>
+
+      <p>
+        <strong>3. My favorite movies are A Silent Voice, Epic, and Scream.</strong><br />
+        <em>Epic</em> has been my favorite because I find the art style to be so cute and I love the plot — it was chef’s kiss.
+      </p>
+    </div>
+
+    <!-- GIF 2 -->
+    <div
+      class="tenor-gif-embed"
+      data-postid="17328208"
+      data-share-method="host"
+      data-aspect-ratio="1.26984"
+      data-width="100%"
+    >
+      <a href="https://tenor.com/view/animation-film-epic2013-amanda-seyfried-tight-hug-gif-17328208">Epic Movie GIF</a> from
+      <a href="https://tenor.com/search/animation-gifs">Animation GIFs</a>
+    </div>
+  </div>
+
+  <script type="text/javascript" async src="https://tenor.com/embed.js"></script>
+
+  <script>
+    // Interactive lily petals: petals fall and follow cursor randomly, fade out
+
+    const numPetals = 20;
+    const petals = [];
+    const body = document.body;
+
+    function createPetal() {
+      const petal = document.createElement('img');
+      petal.src = 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/White_Lily_Flower.png/240px-White_Lily_Flower.png';
+      petal.className = 'petal';
+      petal.style.width = `${20 + Math.random() * 30}px`;
+      petal.style.left = `${Math.random() * window.innerWidth}px`;
+      petal.style.top = `-${50 + Math.random() * 100}px`;
+      petal.style.opacity = 0;
+      body.appendChild(petal);
+      petals.push(petal);
+
+      const duration = 5000 + Math.random() * 5000;
+      const startLeft = Math.random() * window.innerWidth;
+      const endLeft = startLeft + (Math.random() * 200 - 100);
+      petal.style.left = `${startLeft}px`;
+
+      requestAnimationFrame(() => {
+        petal.style.transition = `transform ${duration}ms linear, opacity ${duration / 2}ms linear`;
+        petal.style.transform = `translate(${endLeft - startLeft}px, ${window.innerHeight + 100}px) rotate(${Math.random() * 360}deg)`;
+        petal.style.opacity = 1;
+      });
+
+      setTimeout(() => {
+        petal.remove();
+        const index = petals.indexOf(petal);
+        if (index > -1) petals.splice(index, 1);
+      }, duration + 100);
+    }
+
+    setInterval(createPetal, 800);
+
+    body.addEventListener('mousemove', () => {
+      if (Math.random() < 0.1) {
+        createPetal();
+      }
+    });
+  </script>
+</body>
+</html>
